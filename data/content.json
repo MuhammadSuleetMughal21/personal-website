@@ -44,10 +44,41 @@
   },
   "projects": [
     {
+      "id": "stride-sync-pro",
+      "name": "StrideSync Pro",
+      "year": "2026",
+      "category": "Lifestyle",
+      "color": "#ca811c",
+      "description": "A barn management app for horse trainers and owners: horse records, a calendar for events, vet visits and routine care, plus expenses, winnings and owner billing in one place.",
+      "features": [
+        "Horse profiles with feed, medications, routines and documents like Coggins and registration papers",
+        "Colour-coded calendar for career events, vet and care appointments, with nearby events on a map",
+        "Per-horse expenses and earnings, trainer/owner splits, owner invoices and monthly P&L reports"
+      ],
+      "tags": [
+        "React Native",
+        "Subscriptions",
+        "Maps"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "appStore": "https://apps.apple.com/us/app/stridesync-pro/id6760380036",
+      "playStore": "",
+      "screens": [],
+      "banners": [
+        "/media/store-stride-sync-pro-1.jpg",
+        "/media/store-stride-sync-pro-2.jpg",
+        "/media/store-stride-sync-pro-3.jpg"
+      ],
+      "featured": false
+    },
+    {
       "id": "iter",
       "name": "ITER Travel Planner",
       "year": "2025",
       "category": "Travel",
+      "color": "#7c6cff",
       "description": "A travel planning app that helps users build, organize and manage trips end to end.",
       "features": [
         "AI itinerary generation with day-by-day plans",
@@ -63,7 +94,6 @@
         "iOS",
         "Android"
       ],
-      "color": "#7c6cff",
       "appStore": "https://apps.apple.com/us/app/iter-ai-travel-trip-planner/id6748836872",
       "playStore": "https://play.google.com/store/apps/details?id=com.iter.travel.app",
       "screens": [],
@@ -79,6 +109,7 @@
       "name": "FitFindAI",
       "year": "2025",
       "category": "Health · AI",
+      "color": "#22c55e",
       "description": "An AI-powered fitness discovery app that surfaces tailored workouts and classes.",
       "features": [
         "AI-matched workouts and classes for each user",
@@ -94,7 +125,6 @@
         "iOS",
         "Android"
       ],
-      "color": "#22c55e",
       "appStore": "https://apps.apple.com/us/app/fitfindai/id6751608719",
       "playStore": "https://play.google.com/store/apps/details?id=com.fitandfun",
       "screens": [],
@@ -110,6 +140,7 @@
       "name": "GasUp",
       "year": "2024",
       "category": "Logistics",
+      "color": "#f97316",
       "description": "On-demand fuel delivery with live order tracking and real-time status updates.",
       "features": [
         "On-demand fuel ordering in a few taps",
@@ -125,7 +156,6 @@
         "iOS",
         "Android"
       ],
-      "color": "#f97316",
       "appStore": "https://apps.apple.com/us/app/gasup/id6753995456",
       "playStore": "",
       "screens": [],
@@ -141,6 +171,7 @@
       "name": "Sylenze",
       "year": "2024",
       "category": "Education",
+      "color": "#38bdf8",
       "description": "A secure school video-sharing platform built for safe, private classroom content.",
       "features": [
         "Secure, private video sharing built for schools",
@@ -156,7 +187,6 @@
         "iOS",
         "Android"
       ],
-      "color": "#38bdf8",
       "appStore": "https://apps.apple.com/us/app/sylenze/id6759919165",
       "playStore": "https://play.google.com/store/apps/details?id=com.sylenze",
       "screens": [],
@@ -172,6 +202,7 @@
       "name": "Kowala",
       "year": "2024",
       "category": "Health · Wellbeing",
+      "color": "#f43f5e",
       "description": "A student wellbeing and social-emotional learning app supporting teen mental health.",
       "features": [
         "Daily wellbeing check-ins for students",
@@ -187,7 +218,6 @@
         "iOS",
         "Android"
       ],
-      "color": "#f43f5e",
       "appStore": "https://apps.apple.com/us/app/kowala-teen-wellbeing/id6758218557",
       "playStore": "https://play.google.com/store/apps/details?id=com.mindzen",
       "screens": [],
@@ -203,6 +233,7 @@
       "name": "Docucares",
       "year": "2026",
       "category": "Healthcare",
+      "color": "#2563eb",
       "description": "A documentation and compliance app for home care agencies: nurses schedule visits and complete assessment forms on their phone, and the office reviews and tracks compliance.",
       "features": [
         "Visit scheduling with pending, overdue and returned-for-correction states",
@@ -217,7 +248,6 @@
       "platforms": [
         "Android"
       ],
-      "color": "#2563eb",
       "appStore": "",
       "playStore": "https://play.google.com/store/apps/details?id=com.docucare_app",
       "screens": [],
@@ -233,6 +263,7 @@
       "name": "RememberMe Memorial",
       "year": "2026",
       "category": "Lifestyle",
+      "color": "#d4a373",
       "description": "A digital memorial app that pairs each life story with an engraved QR plaque, so anyone who scans it can explore photos, videos and memories.",
       "features": [
         "Memorials with life timeline, photo and video galleries, and voice recordings",
@@ -247,7 +278,6 @@
       "platforms": [
         "iOS"
       ],
-      "color": "#d4a373",
       "appStore": "https://apps.apple.com/us/app/rememberme-memorial/id6814919813",
       "playStore": "",
       "screens": [],
@@ -263,6 +293,7 @@
       "name": "Spot Marketmap",
       "year": "2026",
       "category": "Marketplace",
+      "color": "#3b82f6",
       "description": "A marketplace for discovering and listing cars and real estate, with map-based search and direct buyer–seller chat.",
       "features": [
         "Car and property listings with search, filters and a map view",
@@ -277,7 +308,6 @@
       "platforms": [
         "iOS"
       ],
-      "color": "#3b82f6",
       "appStore": "https://apps.apple.com/pk/app/spot-marketmap/id6746220715",
       "playStore": "",
       "screens": [],
@@ -293,6 +323,7 @@
       "name": "ModWorks",
       "year": "2025",
       "category": "Productivity",
+      "color": "#e879f9",
       "description": "A field work and task management app for coordinating on-site teams and jobs.",
       "features": [
         "Field task assignment and scheduling",
@@ -307,7 +338,6 @@
       "platforms": [
         "iOS"
       ],
-      "color": "#e879f9",
       "appStore": "https://apps.apple.com/us/app/modworks/id6757504792",
       "playStore": "",
       "screens": [],
@@ -323,6 +353,7 @@
       "name": "Havera",
       "year": "2024",
       "category": "E-commerce",
+      "color": "#a78bfa",
       "description": "A gamified rewards and loyalty app that keeps customers engaged and coming back.",
       "features": [
         "Gamified rewards and loyalty points",
@@ -337,7 +368,6 @@
       "platforms": [
         "Android"
       ],
-      "color": "#a78bfa",
       "appStore": "",
       "playStore": "https://play.google.com/store/apps/details?id=com.havera",
       "screens": [],
@@ -353,6 +383,7 @@
       "name": "Industrial PMR",
       "year": "2025",
       "category": "Industrial",
+      "color": "#94a3b8",
       "description": "An industrial maintenance and reporting app for logging issues and tracking repairs.",
       "features": [
         "Maintenance logging and incident reporting",
@@ -368,7 +399,6 @@
         "iOS",
         "Android"
       ],
-      "color": "#94a3b8",
       "appStore": "https://apps.apple.com/us/app/industrialpmr/id6744401857",
       "playStore": "https://play.google.com/store/apps/details?id=com.industrialpmr",
       "screens": [],
@@ -384,6 +414,7 @@
       "name": "Fitness By Gracie",
       "year": "2024",
       "category": "Health",
+      "color": "#2dd4bf",
       "description": "A personal fitness coaching app connecting clients with tailored training plans.",
       "features": [
         "1:1 coaching with tailored training plans",
@@ -398,7 +429,6 @@
       "platforms": [
         "iOS"
       ],
-      "color": "#2dd4bf",
       "appStore": "https://apps.apple.com/us/app/fitnessbygracie/id6473058305",
       "playStore": "",
       "screens": [],
