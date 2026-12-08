@@ -44,36 +44,6 @@
   },
   "projects": [
     {
-      "id": "stride-sync-pro",
-      "name": "StrideSync Pro",
-      "year": "2026",
-      "category": "Lifestyle",
-      "color": "#ca811c",
-      "description": "A barn management app for horse trainers and owners: horse records, a calendar for events, vet visits and routine care, plus expenses, winnings and owner billing in one place.",
-      "features": [
-        "Horse profiles with feed, medications, routines and documents like Coggins and registration papers",
-        "Colour-coded calendar for career events, vet and care appointments, with nearby events on a map",
-        "Per-horse expenses and earnings, trainer/owner splits, owner invoices and monthly P&L reports"
-      ],
-      "tags": [
-        "React Native",
-        "Subscriptions",
-        "Maps"
-      ],
-      "platforms": [
-        "iOS"
-      ],
-      "appStore": "https://apps.apple.com/us/app/stridesync-pro/id6760380036",
-      "playStore": "",
-      "screens": [],
-      "banners": [
-        "/media/store-stride-sync-pro-1.jpg",
-        "/media/store-stride-sync-pro-2.jpg",
-        "/media/store-stride-sync-pro-3.jpg"
-      ],
-      "featured": false
-    },
-    {
       "id": "iter",
       "name": "ITER Travel Planner",
       "year": "2025",
